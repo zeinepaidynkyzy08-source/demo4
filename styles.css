@@ -1,0 +1,102 @@
+body {
+  display: flex;
+  justify-content: center;
+}
+.container {
+  width: 1200px;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+    Oxygen, Ubuntu, Cantarell, "Open Sans", "Helvetica Neue", sans-serif;
+}
+.location img {
+  width: 1200px;
+}
+.location {
+  position: relative;
+}
+.location .btn {
+  background-color: black;
+  padding: 10px 20px;
+  text-decoration: none;
+  color: white;
+  position: absolute;
+  top: 20px;
+  left: 80px;
+}
+.location .loc {
+  width: 30px;
+  position: absolute;
+  top: 270px;
+  left: 600px;
+}
+.black {
+  display: flex;
+  background-color: black;
+  justify-content: space-between;
+  padding: 60px 100px;
+}
+.box1 {
+  color: white;
+}
+.box2 h2 {
+  color: rgb(224, 181, 117);
+}
+.box2 p {
+  color: gray;
+  line-height: 1.5;
+}
+.footer {
+  display: flex;
+  background-color: rgb(224, 181, 117);
+  gap: 200px;
+  padding: 50px 100px;
+}
+.footer h1 {
+  margin: 0;
+}
+.footer p {
+  color: rgb(0, 0, 0);
+  line-height: 1.5;
+}
+
+@media screen and (max-width: 450px) {
+  .container {
+    width: 450px;
+  }
+  .location img {
+    object-position: center;
+    object-fit: cover;
+    width: 450px;
+    height: 500px;
+  }
+  .location {
+    overflow: hidden;
+  }
+  .location .loc {
+    width: 40px;
+    height: 45px;
+    position: absolute;
+    top: 230px;
+    left: 220px;
+  }
+  .black {
+    display: flex;
+    flex-direction: column;
+    background-color: black;
+
+    padding: 60px 20px;
+  }
+  .footer {
+    display: flex;
+    background-color: rgb(224, 181, 117);
+    gap: 30px;
+    flex-direction: column;
+    padding: 50px 20px;
+  }
+  .footer h1 {
+    margin: 0;
+  }
+  .footer p {
+    color: rgb(0, 0, 0);
+    line-height: 1.5;
+  }
+}
